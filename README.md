@@ -1,5 +1,7 @@
 # RecallBridge
 
+Case study and project notes: [debuggerpaco.pages.dev/recallbridge](https://debuggerpaco.pages.dev/recallbridge/)
+
 RecallBridge is a source-linked product recall search and watchlist application. It brings recent consumer product, food, and medical device recall records into one normalized interface, then explains why a saved product may match a recall.
 
 [![Open RecallBridge](https://img.shields.io/badge/Live_App-Open_RecallBridge-17383B?style=for-the-badge)](https://recallbridge.onrender.com/)
